@@ -7,9 +7,6 @@ contributors: [Svein Høier, Jenny Ostrop]
 page_id: support_00_start_writing
 description: Supporting DMP Information, DMP writing, Data Stewardship Wizard, DSW, User guide
 sidebar: dmp_supporting_information
-dsw:
-- name: About the Data Management Plan
-  uuid: knowledge-models/d85c6b88-c504-4799-84ed-030c87d90001/preview?questionUuid=7ed9939b-b85c-48bf-87f5-2aa081bb5267
 other:
 - name: DSW User Guidance
   url: https://guide.ds-wizard.org/en/latest/application/projects/list/detail/questionnaire.html
@@ -40,6 +37,13 @@ It is recommended to choose a descriptive title for the project that makes it ea
 {% include image.html file="dsw_start.png" caption="Create a project: Use the 'Start your DMP' shortcut or start from the Projects menu. " alt="Screenshot side navigation" %}
 
 Projects/ planning drafts are auto-saved, details can be seen under **Projects** – last edited. Management of your plans, editing, revisions, exports – it all starts here.
+
+### Project title
+
+Make a title for the data management plan which makes it clear which research project it relates to. If a project has multiple DMPs, then add information about which part or package of the project this specific plan is for. If you wish to change the project title later, you can simply edit it by clicking on it within the project.
+
+* E.g. "Data Management Plan for AMAZING - A really fantastic project, 2020-2024"
+* E.g. "Data Management Plan for AMAZING - A really fantastic project, WP3 the complex data collection, 2020-2024"
 
 ## Choose the right project template
 
@@ -164,6 +168,10 @@ Use the **Documents tab** to download finalised plans in different formats. Use 
 Useful: DMP versions can be named in the **Version history** tab (under the 'Share'-button).
 
 {% include image.html file="dsw_export.png" caption="Different export formats can be generated from the 'Documents' tab" alt="Screenshot of document export." %}
+
+## Submit documents
+
+
 
 ## Project Settings
 

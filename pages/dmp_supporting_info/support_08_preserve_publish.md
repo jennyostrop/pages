@@ -97,7 +97,12 @@ Archives with restricted access in Norway:
 
 When deciding where to archive the data, make sure you chose an archive where the dataset is assigned a persistent identifier (PID). Two commonly used PIDs are Digital Object Identifier (DOI) and handle. With a PID assigned, you are guaranteed that the dataset may be referred to with correct identifier for findability. The (not uncommon) problem of URLs that stop working for some reason is then avoided. Archives assigning DOIs is also a sign of quality, since there is minimum requirements to the metadata schema used in order to acquire a DOI.
 
+
 ## Question-specific guidance
+
+### Who else could be interested in us in using data from this project?
+
+Thinking through who could be interested in the data that is used or produced in a research project, contributes to the project's impact and can motivate good data management practices.
 
 ### Can all of the data become completely open over time?
 

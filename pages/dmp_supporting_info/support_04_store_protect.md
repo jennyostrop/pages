@@ -45,9 +45,9 @@ If specific storage solutions are chosen as the project proceeds with data proce
 
 ### Which data storage guidelines will you be following?
 
-Institutions commonly have a storage guide that explains available infrastructure and which data can be stored where.
+Institutions commonly have storage guidelines that help with information security classification and inform about available infrastructure and which data can be stored where.
 
-Please use the 'Add' button for adding any new guide. Selecting your institution will provide a link to recommended guidelines. You can also paste a policy/guideline url in the search box to add further guidelines. In collaboration projects there might be multiple relevant storage guidelines for your project.
+Please use the 'Add' button for adding any new guideline. Selecting your institution will provide a link to recommended guidelines. You can also paste a policy/guideline url in the search box to add additional guidelines. In collaboration projects there might be multiple relevant storage guidelines for your project.
 
 Institutional storage guides:
 
@@ -87,16 +87,18 @@ This is also a good opportunity to reflect on the data backup solution, its poss
 
 How easily the members of your project may access the data and how access is controlled can be crucial. The overall capacity and transfer speed of a storage solution can also be critical parameters in case you have larger amounts of data.
 
-#### Where will you store data and documents?
+#### Storage solution
 
-Usually, your storage solution(s) will be selected from the solutions recommended in your institution's storage guide. If applicable, provide a link to the description of the storage solution for later reference.
+Usually, your storage solution(s) will be selected from the solutions recommended in your institution's storage guidelines. If applicable, provide a link to the description of the storage solution for later reference.
 
-Consult institutional storage guides and information about institutionally managed storage provided by the respective IT departments:
+Consult institutional storage guide as well as information about institutionally managed storage solutions provided by the respective IT departments:
 
 * [NTNU Data storage guide](https://i.ntnu.no/wiki/-/wiki/English/Data+storage+guide)
 * [UiB Storage guide](https://www.uib.no/en/foremployees/153608/storage-guide)
 * [UiO Data storage guide](https://www.uio.no/english/services/it/security/lsis/storage-guide.html)
 * [UiT Research data portal - Processing and storage](https://en.uit.no/research/research-dataportal/art?p_document_id=729174)
+
+If using a storage solution is associated with costs, remember to include them in the chapter [Responsibilities and resources](/pages/support_09_responsibilities_resources). In many cases the costs will vary depending on the needs and nature of your project and perhaps by requirements from your funding source. If you are using commercial cloud storage, also consider that traffic in and out of the system might be charged.
 
 Storage solution examples (non-exhaustive):
 
@@ -126,7 +128,7 @@ Storage solution examples (non-exhaustive):
     * E.g. Overleaf, Googledocs
 * Online platforms offering software-as-a-service
 
-#### Information security level(s) your storage solution will be used for
+#### Information security level(s) this storage solution will be used for
 
 While the general information security levels used at Norwegian higher educational institutions are similar to each other (open/ green, limited/ yellow, confidential/ red, strictly confidential/ black), the actual classification of which data falls into which category and which solution is allowed for which security level might vary between institutions and from case to case. Be aware that dual use research and restricted information may need to follow separate provisions.
 
@@ -139,7 +141,7 @@ Please consult the institutional storage guides for details:
 
 If the chosen storage solution has access restrictions, describe who will have access and how access rights will be controlled.
 
-#### Storage solution structure
+#### How will data in this storage solution be structured?
 
 Indicate which data structure best describes the respective storage solution.
 
@@ -152,7 +154,7 @@ Indicate which data structure best describes the respective storage solution.
 * Application-specific data storage
     * Some applications may have their own data structure that can only be accessed through the application. Examples: some Electronic Lab Notebook (ELN) or Electronic Data Capture (EDC) applications
 
-#### Backups
+#### What backup solution(s) will you apply?
 
 If you use institutional solutions, the institution commonly provides backup and functionality for snapshots, that allow you to restore data. Information should be provided by your IT department. It is good to be aware of the backup routines and frequency, and possible limitations of these before the need to recover data appears in your project.
 
@@ -188,11 +190,6 @@ Some storage and backup challenges to be aware of:
 * If snapshots are created at a given frequency (e.g. daily), data generated after the last snapshot may not be possible to recover
 * Retainment policies for common solutions such as SharePoint/OneDrive may be different between institutions. Make sure you know what happens to data storage at your institution when employees leave or shared storage areas remain inactive for an extended time period. If in doubt, check with your IT department.
 * Some research units have a practice of relying on local network attached storage to store data-intensive instrument output or other storage-intensive applications. There have been several occasions where failure of such local network attached storage without external backup led to cost-intensive data recovery operations or data loss.
-
-
-#### Is the storage solution associated with costs?
-
-In case your project requires storage beyond a basic level supplied by your institution, there might be associated costs. It is often best practise to familiarize yourself with storage costs at the outset, so that they can be factored into your budget. In many cases the costs will vary depending on the needs and nature of your project and perhaps by requirements from your funding source. If you are using commercial cloud storage, also consider that traffic in and out of the system might be charged.
 
 #### At the end of the project, what will happen with data in this storage solution?
 

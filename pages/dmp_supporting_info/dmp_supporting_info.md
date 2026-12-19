@@ -24,15 +24,14 @@ It is beneficial to take research data management into consideration already ahe
 The core section is structured according to our DMP template. For each chapter in the DMP, it contains general and question-specific guidance:
 
 * [Get started with DMP writing](/pages/support_00_start_writing)
-* [1 - About the DMP](/pages/support_01_about_dmp)
-* [2 - About the research project](/pages/support_02_about_research)
-* [3 - Legal and ethical aspects](/pages/support_03_legal_ethics)
-* [4 - Storing and protecting data during the project](/pages/support_04_store_protect)
-* [5 - Reusing or collecting data](/pages/support_05_reuse_collect)
-* [6 - Data documentation during the project](/pages/support_06_document)
-* [7 - Processing, analysing and interpreting data](/pages/support_07_process_analyse)
-* [8 - Archiving and publishing data](/pages/support_08_preserve_publish)
-* [9 - Responsibilities and resources](/pages/support_09_responsibilities_resources)
+* [1 - About](/pages/support_02_about_research)
+* [2 - Legal and ethical aspects influencing data management](/pages/support_03_legal_ethics)
+* [3 - Storing and protecting data during the project](/pages/support_04_store_protect)
+* [4 - Reusing or collecting data](/pages/support_05_reuse_collect)
+* [5 - Data documentation during the project](/pages/support_06_document)
+* [6 - Processing, analysing and interpreting data](/pages/support_07_process_analyse)
+* [7 - Archiving and publishing data](/pages/support_08_preserve_publish)
+* [8 - Responsibilities and resources](/pages/support_09_responsibilities_resources)
 
 Finally, we explain relevant terminology:
 

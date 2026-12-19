@@ -124,20 +124,7 @@ Resources on version control:
 * [The Turing Way: Version Control for Data](https://the-turing-way.netlify.app/reproducible-research/vcs/vcs-data.html)
 * [Software Carpentry: Version Control with Git](https://swcarpentry.github.io/git-novice/)
 
-### Will you monitor data integrity once it has been collected?
 
-It is important to ensure that the data in your project is not corrupted through [transfer problems](https://en.wikipedia.org/wiki/Data_corruption), [data degradation (bitrot)](https://en.wikipedia.org/wiki/Data_degradation), vandalism, or human error. This is particularly important if data is transferred between sites/machines, and in complex projects with several people involved. Is it clear what should be done if an error is detected?
-
-Examples of procedures to monitor data quality:
-
-* One common procedure to detect data changes is to calculate checksums (e.g. [SHA256](https://hashgenerator.tools/blog/how-to-verify-sha256.html)) that can be stored and compare after transfers and time
-* Repeating measurements on the same samples/objects
-* In complex projects, it can be a good idea to define routines for if a
-
-Further reading:
-
-* [RDMkit: Data quality](https://rdmkit.elixir-europe.org/data_quality.html)
-* [FAIRCookbook: How to create checksum files](https://faircookbook.elixir-europe.org/content/recipes/findability/checksum-create.html)
 
 ### Will you be integrating or linking data from different origins or different types of data?
 

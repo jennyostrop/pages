@@ -24,23 +24,33 @@ turing:
 {% include callout.html type="tip" content="
 **Why is this topic important**
 
-* Defining responsibilities, project involvement and cost related to research data management is highly important when planning and conducting research projects
+* Defining responsibilities, project involvement and resources related to research data management is highly important when planning and conducting research projects
 * Relevant estimates of costs for research data management should be included when applying for financing, and this chapter will help you to develop relevant estimates
+* How will the DMP be maintained as a living document?
 " %}
 
 ## About this chapter
 
-In this chapter, you are asked to define responsibilities, who will be involved in the project, and the cost related to research data management. Remember that additional expertise can be needed when covering the areas of responsibility in the project. Also remember that cost can be relevant both for facilities, equipment, hardware, software, license costs or other recurring fees, preservation and archiving, costs for preparing data for publication and more. The questions in this chapter cover such aspects of research data management.
+In this chapter, you are asked to define responsibilities, and resources required for research data management in the project. Remember that additional expertise can be needed for executing data management in the project. Costs related to data management can include costs for personnel, facilities, equipment, hardware, software, license costs or other recurring fees, preservation and archiving, costs for preparing data for publication and more. As a living document, the DMP should be revised regularly.
+
+### DMP as a living document
+
+A DMP should be considered a living document and be revised as the project develops. When the first draft is written some aspects may not be in place but become evident as the project progresses. It is therefore recommended to schedule updates of the DMP and assign a responsible person for its updating. When a project is completed, the DMP should be updated with all research outputs produced.
+
 
 ## Question-specific guidance
 
-### Have data management responsibilities in the project been assigned?
+### Who will be responsible for data management in the project?
 
-Being specific about data management responsibilities in a project is recommended. Contributors and their roles should be specified in the chapter 'About the Data Management Plan'. In educational settings, the supervisor(s) should be specified as they have formal responsibility for data management.
+Being specific about data management responsibilities in a project is recommended. Contributors and their roles should be specified in the chapter [About the Data Management Plan](/pages/support_02_about_research). If responsibility for the data management in the project is shared between contributors, their responsibilities for each involved contributor should be specified.
 
-### To execute the project, is additional expertise required?
+### Did you or will you consult with research data management experts?
 
-In the context of research data management this could include:
+Find contact points and local and disciplinary experts under [Get local/disciplinary support](/pages/support_00_local_disc).
+
+### To execute data management in the project, is additional expertise required?
+
+In the context of research data management experts could include:
 
 * Data Stewards
 * Data Engineers
@@ -50,34 +60,24 @@ In the context of research data management this could include:
 * Data protection specialists
 * Legal advisors
 
-### To execute the project, are arrangements needed to access facilities or equipment?
+### What will be the costs for implementing data management in the project?
+Most research funders consider costs for research data management eligible costs in grant applications. Include both one-time and recurring costs. For recurring expenses, summarize the expected costs for the project period.
 
-Necessary arrangements to access facilities or equipment may include training project members, arranging facility access, or executing security clearance. Consider that these processes can be time-consuming, and therefore should be planned for.
+Examples:
+* personnel costs. Consider the time and effort required for data management during the project as well as preparing data for publication.
+* costs for data acquisition or access to existing datasets
+* costs for data storage in the active phase of the project
+* costs for use of data infrastructure
+* costs for software licenses or other recurring fees to work with data
+* costs for data archiving and preservation. This may include fees for data curation.
 
-Contributors and their roles should be specified in the chapter 'About the Data Management Plan'. In educational settings, the supervisor(s) should be specified as they have formal responsibility for data management.
+### Have your made plans for revisions of this DMP?
 
-### Will you require hardware or software in addition to what is usually available in the institute?
+For the data management plan to function as a project tool, the plan should be updated as the project evolves, and changes or issues occur. By planning for revisions and assigning responsibility for revisions you contribute to safeguarding the data collected or produced during the project. It is recommended to schedule revisions at given dates, at regular intervals or connected to milestones in the project. Responsibility for DMP revisions can be specified based on the contributor list.
 
-Please specify whether access needs to be arranged or equipment or software needs to be purchased in order to enable the project.
+It is considered best practice for research transparency and open research to submit the data management plan and its updates to an open repository like [zenodo](https://zenodo.org/). This may be required by some funders. Submitting your DMP means that it will be permanently archived, get a DOI, and one can easily share and refer to the plan in collaborations and future grant applications.
 
-### Will there be software license costs or other recurring fees to work with data or documents?
+Another option can be to publish the DMP in specialised journals or publishing platforms such as [RIO](https://riojournal.com/) as a full peer-reviewed publication, as also recommended by Horizon Europe.
 
-Please specify whether you are using any commercially licensed products to keep data, software or documents available, for which a regular fee must be paid.
+For projects with information security requirements (e.g. dual use research, protection of intellectual property rights and/or commercial interests), the DMP itself could contain sensitive information. If applicable, the data management plan should not be published.
 
-Make sure required commercially licensed products will be kept running by the department or institute. It is advisable to also have a plan for ensuring data access when a service is discontinued, e.g. by having data copies in a non-proprietary format.
-
-### Will data storage in the active phase of the project be associated with costs?
-
-Please specify whether data storage will come with a cost in the active phase.
-
-### Will data preservation and archiving be associated with costs?
-
-Please specify whether data preservation and archiving beyond the project phase will be associated with costs. This may include fees for data curation.
-
-### Did you budget for the time and effort it will take to prepare the data for publication?
-
-Please specify whether preparation of data for publication will be associated with costs. Consider the time and effort required.
-
-### What will be the total costs for data management in the project?
-
-Summarise the expected costs based on the answering previous questions and estimated costs. If you are converting currencies, remember to indicate the conversion rate.

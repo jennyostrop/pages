@@ -1,7 +1,7 @@
 ---
 layout: page
 <!--type: cheat_sheet-->
-title: Legal and ethical aspects
+title: Legal and ethical aspects influencing data management
 search_exclude: false
 contributors: [Jenny Ostrop, Live Kvale, Ingrid Heggland]
 page_id: support_03_legal_ethics
@@ -43,16 +43,6 @@ turing:
 ## About this chapter
 
 National legislation, institutional guidelines and international norms have implications for the handling of research data. Often there is a need to balance availability and openness with confidentially. Both researchers and research institutions are legally responsible for complying with legal and ethical requirements.
-
-### The research-performing institution(s)
-
-The research institution has an overarching responsibility for following the applicable legislation and ensuring that research ethical norms are followed. In all research collaborations, it is important to define roles and responsibilities and document them in agreements or contracts.
-
-Research institution commonly have policies or guidelines for data management, sometimes as part of Open Science guidelines. There may also be specific routines or processes to be followed. Identifying such policies, guidelines, or processes will help you recognize research data management requirements and routines to be aware of.
-
-According to the [Act relating to the processing of personal data (The Personal Data Act, Norwegian: Personvernloven)](https://lovdata.no/dokument/NLE/lov/2018-06-15-38) the host institution usually is the data controller. If responsibility is to be shared between institution, this must be contractually specified.
-
-In projects that are regulated by [the Health Research Act (Norwegian: Helseforskningsloven)](https://lovdata.no/dokument/NL/lov/2008-06-20-44), the host institution acts as [research-responsible entity (Norwegian: Forskningsansvarlig)](https://www.forskningsetikk.no/ressurser/fbib/lover-retningslinjer/forskningsansvarlig-ihht-helseforskningsloven/ "2024-07-17").
 
 ### Research Ethical Guidelines and Codes of conduct
 
@@ -117,7 +107,6 @@ Further information:
 * [Research Data Alliance Norway (NO-RDA): Guidance for sharing research data containing personal data *in Norwegian*](https://doi.org/10.18711/j7pc-7883){:lang="no"}
 * sikresiden.no e-learning course [Protection of privacy (GDPR) and ethics in research](https://www.sikresiden.no/en/preventive/safetyandsecuretraining "2025-10-06")
 
-
 ### Sensitive data
 
 Sensitive data is data that must be protected against unwanted disclosure. Personal data is one of many reasons to take precautions when processing and storing data. The guiding principle in research data management and making data accessible is "as open as possible, as closed as necessary".
@@ -145,34 +134,12 @@ Further information:
 
 * [Report How should we share research data? (2021)](https://www.forskningsradet.no/siteassets/publikasjoner/2021/how-should-we-share-research-data.v2.pdf)
 
+
 ## Question-specific guidance
 
-### Involved institution(s)/partner(s)
+### Which research ethical guidelines do you follow?
 
-Specifying the host institution and possible collaboration partners is important as this defines legal responsibilities and implies which guidelines are to be followed.\
-Read more about [The research-performing institution(s).](/pages/support_03_legal_ethics#the-research-performing-institution)
-
-The questionnaire is integrated with the [Research Organization Registry (ROR)](https://ror.org/search "2024-07-16") to unambiguously identify institutions. In case the organisation is not registered, type the name and click outside of the text box and the string will be saved.
-
-Please identify both the host institution (In multi-partner projects: coordinating institution) and possible collaboration partners or external parties/subcontractors contributing to the project. If your project has scientific collaborators or external partners, please indicate any relevant contracts or collaboration agreements for later reference. If documents to not have an unique identifier, refer e.g. to the document number in the institutional archival system.\
-Formalising collaboration in an agreement/contract is recommended. It can include who has access to and/or controls what data, assign responsibilities to project partners, and define under what license data and other projects results will be published.
-
-We assume that the localization of the host institution (in multi-partner projects: coordinating institution) defines the applicable legislation. If this should not apply, make sure to indicate this as a relevant agreement related to the collaboration partner.
-
-For help with contract-related questions contact legal advisors at your institution:
-
-* [NTNU: Kontraksmaler og signeringsfullmakt *Norwegian only*](https://i.ntnu.no/wiki/-/wiki/Norsk/Kontraktsmaler+og+signeringsfullmakt "2024-09-04"){:lang="no"}
-* [UiB: Contracts and legal counselling *Norwegian only*](https://www.uib.no/boa/17236/kontrakter-og-juridisk-r%C3%A5dgivning "2024-09-04"){:lang="no"}
-* [UiO: Contracts](https://www.rutiner.uio.no/english/procedures-guidelines/research/contracts/ "2024-09-04")
-* [UiT: Agreements for research](https://en.uit.no/om/internasjonalisering/portal?p_document_id=481109 "2024-09-04")
-
-Further information:
-
-* [The Research Council of Norway: Collaboration agreements](https://www.forskningsradet.no/en/financing/received-funding/collaboration-agreements/)
-
-### Indicate applicable general research ethical guidelines
-
-All researches are to follow general research ethical guidelines and ethical considerations may affect how data will be handled and shared.
+The [Act on Ethics and Integrity in Research (Norwegian: Forskningsetikkloven)](https://lovdata.no/dokument/NL/lov/2017-04-28-23) requires all scientists to follow recognised research ethical guidelines. Ethical considerations in a research project may affect how the research data can be handled and shared.
 
 Institutional resources on research ethics:
 
@@ -181,17 +148,14 @@ Institutional resources on research ethics:
 * [Research ethics at UiO](https://www.uio.no/english/for-employees/support/research/research-ethics/ "2024-07-17")
 * [UiT Research Ethics](https://en.uit.no/research/ethics)
 
-You can select from the following list of general research ethical guidelines, based on resources provided by the National Research Ethics Committees:
-
-* [a. The European Code of Conduct for Research Integrity](https://allea.org/code-of-conduct/ "2024-07-17")
-* [b. National Research Ethics Committees (FEK) - General guidelines](https://www.forskningsetikk.no/en/guidelines/general-guidelines/ "2024-07-17")
-* [c. Guidelines for Research Ethics in the Social Sciences and the Humanities by the National Committee for Research Ethics in the Social Sciences and the Humanities (NESH)](https://www.forskningsetikk.no/en/about-us/our-committees-and-commission/nesh/guidelines-nesh/guidelines-for-research-ethics-in-the-social-sciences-and-the-humanities/ "2024-12-06")
-* [d. Guidelines for Research Ethics in Science and Technology by The Norwegian National Committee for Research Ethics in Science and Technology (NENT)](https://www.forskningsetikk.no/en/about-us/our-committees-and-commission/nent/guidelines-nent/guidelines-for-research-ethics-in-science-and-technology/ "2024-07-17")
-* [e. Ethical Principles for Medical Research Involving Human Subjects (Declaration of Helsinki)](https://www.wma.net/policies-post/wma-declaration-of-helsinki-ethical-principles-for-medical-research-involving-human-subjects/ "2024-07-17")
-* [f. Guidelines by The Norwegian National Research Ethics Committee for medical and health research (NEM)](https://www.forskningsetikk.no/en/guidelines/medical-and-health-research/guidelines-by-nem/ "2024-07-17")
-* [g. Guidelines for Ethical Research on Human Remains by The Human Remains Committee](https://www.forskningsetikk.no/en/guidelines/human-remains/guidelines-for-research-ethics-on-human-remains/ "2024-07-17")
-* [h. Convention on Human Rights and Biomedicine (Oviedo Convention)](https://www.coe.int/en/web/bioethics/oviedo-convention "2024-07-19")
-* [i. Ethical Guidelines for the Use of Animals in Research](https://www.forskningsetikk.no/en/guidelines/science-and-technology/ethical-guidelines-for-the-use-of-animals-in-research/ "2024-07-17")
+Make sure you are familiar with the [General guidelines from the National Research Ethics Committees (FEK)](https://www.forskningsetikk.no/en/guidelines/general-guidelines/ "2024-07-17") and [The European Code of Conduct for Research Integrity (ALLEA)](https://allea.org/code-of-conduct/ "2024-07-17"). You can select applicable guidelines from the following list of the most common discipline-specific research ethical guidelines, based on resources provided by the National Research Ethics Committees:
+* [a. Guidelines for Research Ethics in the Social Sciences and the Humanities by the National Committee for Research Ethics in the Social Sciences and the Humanities (NESH)](https://www.forskningsetikk.no/en/about-us/our-committees-and-commission/nesh/guidelines-nesh/guidelines-for-research-ethics-in-the-social-sciences-and-the-humanities/ "2024-12-06")
+* [b. Guidelines for Research Ethics in Science and Technology by The Norwegian National Committee for Research Ethics in Science and Technology (NENT)](https://www.forskningsetikk.no/en/about-us/our-committees-and-commission/nent/guidelines-nent/guidelines-for-research-ethics-in-science-and-technology/ "2024-07-17")
+* [c. Ethical Principles for Medical Research Involving Human Subjects (Declaration of Helsinki)](https://www.wma.net/policies-post/wma-declaration-of-helsinki-ethical-principles-for-medical-research-involving-human-subjects/ "2024-07-17")
+* [d. Guidelines by The Norwegian National Research Ethics Committee for medical and health research (NEM)](https://www.forskningsetikk.no/en/guidelines/medical-and-health-research/guidelines-by-nem/ "2024-07-17")
+* [e. Guidelines for Ethical Research on Human Remains by The Human Remains Committee](https://www.forskningsetikk.no/en/guidelines/human-remains/guidelines-for-research-ethics-on-human-remains/ "2024-07-17")
+* [f. Convention on Human Rights and Biomedicine (Oviedo Convention)](https://www.coe.int/en/web/bioethics/oviedo-convention "2024-07-19")
+* [g. Ethical Guidelines for the Use of Animals in Research](https://www.forskningsetikk.no/en/guidelines/science-and-technology/ethical-guidelines-for-the-use-of-animals-in-research/ "2024-07-17")
 
 Read more about [Research Ethical Guidelines and Codes of conduct.](/pages/support_03_legal_ethics#research-ethical-guidelines-and-codes-of-conduct)
 
@@ -220,18 +184,22 @@ Further information:
 
 Read more about [Research Ethical Guidelines and Codes of conduct.](/pages/support_03_legal_ethics#research-ethical-guidelines-and-codes-of-conduct)
 
-### Does the project require ethical pre-approval?
+### Does the project require ethical pre-approval from REK, the Regional committees for medical and health research ethics?
 
-![Static Badge](https://img.shields.io/badge/Wizard-ELSI-%231abc9cff) *Specific to projects with ethical/legal considerations*\
-If the project involves health research, use of human biological material, testing on animals or similar, a pre-approval is likely needed to execute the project. The approval case numbers should be referred to in the DMP.
-
-NB! Registrations of the legal basis of processing personal data are not the same as a research ethics assessment. This should therefore not be included here, but addressed in the next question.
+If the project conducts health research involving humans, use of human biological material or health information, pre-approval by the [Regional comittees for medical and health research ethics (REK)](https://rekportalen.no/en/ "2026-12-19") will be needed to execute the project. The approval case numbers (SøknadsID) should be referred to in the DMP.
 
 Read more about [Ethical approvals.](/pages//support_03_legal_ethics#ethical-approvals)
 
+### Does the project require ethical pre-approval from FOTS for animal experiments?
+
+[FOTS (Forsøksdyrforvaltningens tilsyns- og søknadssystem)](https://asp.gitek.no/fdu/pmws.dll/Login "2024-07-17") is the application portal and approval system for animal research by the Norwegian Food Safety Authority (Norwegian: Mattilsynet). The approval case numbers (FOTS-ID) should be referred to in the DMP.
+
+Further information:
+
+* [Mattilsynet on experimental animals *Norwegian only*](https://www.mattilsynet.no/dyr/forsoksdyr "2024-07-17"){:lang="no"}
+
 ### Will any personal data be collected/processed?
 
-![Static Badge](https://img.shields.io/badge/Wizard-ELSI-%231abc9cff) *Specific to projects with ethical/legal considerations*\
 <code> If personal data are collected/processed, make sure to classify information security and choose storage and backup solutions accordingly.</code>
 
 Personal data is any information that can be linked to living person. This includes indirect identification. If data can identify a person directly or indirectly at any stage in the research process, the processing of personal data must be in accordance with The Personal Data Act (Norwegian: Personopplysningsloven), which incorporates the EU General Data Protection Regulation (GDPR) in Norway. The principle of data minimisation should be followed and the collection of personal information should be limited to what is directly relevant and necessary to accomplish a specified purpose.
@@ -251,10 +219,9 @@ Institutional privacy policies:
 * [University of Oslo (UiO)](https://www.uio.no/english/for-employees/support/privacy-dataprotection/personal-data-in-research.html)
 * [UiT The Arctic University of Norway (UiT)](https://uit.no/regelverk/sentraleregler#innhold_742141)
 
+#### Which institutional routines apply?
 
-#### Which institutional privacy routines apply?
-
-Privacy routines at research institutions may differ from each other, it is therefore important to make yourself familiar with the applicable policies and guidelines at your institution.
+Routines for processing personal data at research institutions may differ from each other, it is therefore important to make yourself familiar with the applicable policies and guidelines at your institution.
 
 Please use the 'Add' button for adding any new policy/ guideline. Selecting your institution will provide links to recommended guidelines. You can also paste a url in the search box to add further references. In collaboration projects, consider [which institution will be responsible](/pages/support_03_legal_ethics#the-research-performing-institutions).
 
@@ -279,7 +246,7 @@ Institutional privacy routines:
     * [Processing of personal data in research projects](https://en.uit.no/research/ethics/art?p_document_id=754184 "2024-07-16")
     * [Data protection/ Privacy at UiT](https://en.uit.no/om/informationsecurity#kapittel_705927 "2024-07-16")
 
-#### Privacy considerations
+#### How will the processing of personal data be managed an documented?
 
 The routines regarding processing of personal data differ between institutions. It is the researchers responsibility to make oneself familiar with the requirements at their institution.
 
@@ -287,7 +254,7 @@ Processing of personal data affect choice of storage, and how open data can be a
 
 In this question you refer to the privacy assessment(s) conducted by selecting "Processing of personal data is registered in other system" and adding a reference number to the assessment. If you are not required by your institution to describe the compliance with personal data act in a separate system, you may choose "Privacy considerations step-by-step".
 
-##### Processing of personal data is registered in other system
+##### Processing of personal data is or will be documented in another system
 
 If you already described the processing of personal data in detail in other systems including local registration of personal data processing, the Sikt notification form for personal data, or executing and registering a Data Protection Impact assessment (DPIA), you can refer to these registration(s). Specify the system where the respective registration system and identifier of the project registration. Questions regarding lawful processing of personal data and routines at your institution should be directed to the respective Data Protection Officer (DPO, Norwegian: Personvernombud).
 
@@ -298,35 +265,19 @@ If you already described the processing of personal data in detail in other syst
 * [Sikt notification form for personal data ('Sikt Meldeskjema')](https://sikt.no/en/notification-form-personal-data)
 * For agreements on data processing you can find inspiration in the [Data Agreement Wizard](https://dawid.elixir-luxembourg.org/) - - make sure to clarify the agreement(s) with your institutional legal person as well.
 
-##### Privacy considerations step-by-step
+##### Optional: Explore GDPR considerations
 
 <code> Be aware that you might have to register processing of personal data in additional systems as required by your institution and there is currently no information exchange between systems. </code>
 
 These questions will guide you through relevant considerations concerning collecting/processing personal data in accordance with privacy legislation.
 
-#### How will you document participants information and/or consent?
+#### How will you manage documentation of participants information and/or consent to data sharing?
 
 Documenting permissions form study participants to share data is crucial to making research data available, and often difficult or impossible to obtain in retrospect. It is therefore essential to include information about planned data sharing in the participant information letter and/or consent forms.
 
 Ideally, the permission should be requested in a granular way, with distinct permission to making data available. Unfortunately, guidance on this topic and examples of consent forms that are adapted to European legislation is not easily found, and the lines of what and when is possible is still being drawn up. Consult your [institutional research data management support services](/pages/support_00_local_disc#institutional-rdm-support-alphabetical-order) if you are uncertain about formulations or need examples of how sharing and reuse of data including information about people can be possible.
 
 Remember that the ethical requirement to obtain permission to data sharing from study participants is independent of the legal basis (Norwegian: behandlingsgrunnlag) for processing of personal data as required by GDPR. This difference will however not be evident for research participants and the term 'consent' (Norwegian: samtykke) is often used for both processes. However, the requirements for the two types of consent differ.
-
-##### Research regulated by the Health Research Act
-
-For medical and health research projects, the requirement for obtaining informed consent from subjects is described in chapter 4 of the Health Research Act [Norwegian: Lov om medisinsk og helsefaglig forskning (helseforskningsloven)](https://lovdata.no/dokument/LTI/lov/2008-06-20-44){:lang="no"}.
-
-Please note that the specific 'consent' under GDPR as a legal basis is not equivalent with 'informed consent' in the context of health research. For more information please consult the [Opinion 3/2019 concerning the Questions and Answers on the interplay between the Clinical Trials Regulation (CTR) and the General Data Protection regulation (GDPR)](https://www.edpb.europa.eu/documents/legislative-opinion/opinion-32019-concerning-the-questions-and-answers-on-the-interplay_en) of the European data protection board.
-
-##### Research project using 'public interest' as legal basis
-
-Scientific projects at public research institutions will often rely on public interest as legal basis legal basis for the processing of personal data. For compliance with ethical guidelines, participant permission to archive the data for the purpose of future research, and possibly also educational purposes, should be collected and documented.
-
-##### Research project using 'consent' as legal basis
-
-Consent is a possible legal basis for processing of personal data under GDPR. For processing of certain types of personal data, strict requirements apply and processing needs to be based on a condition in addition to the legal basis. Explicit consent is one such possible condition, which must be freely given, specific, informed and unambiguous (GDPR article 9, article 7, and recital 32).
-
-If consent is used as legal basis for processing of personal data consider asking for permission to archive the data for the purpose of future research, and possibly also educational purposes, as part of both the informed and specific consent. Consult the links below, to see if you can use standard consent clauses, which can be reflected with machine readable metadata.
 
 Institutional resources on participant information and consent:
 
@@ -344,36 +295,38 @@ Resources on participant information and consent forms:
 * [National Research Ethics Committees: Consent](https://www.forskningsetikk.no/en/resources/the-research-ethics-library/data-protection-and-responsibility-concerning-the-individual/consent/)
 * [Sikt guidance on participant information in research projects](https://www.sikt.no/en/studere-eller-forske/notification-form-personal-data "2024-01-23")
 
+##### Research regulated by the Health Research Act
 
-### Will sensitive information (apart from special category personal data) be collected/processed?
+For medical and health research projects, the requirement for obtaining informed consent from subjects is described in chapter 4 of the Health Research Act [Norwegian: Lov om medisinsk og helsefaglig forskning (helseforskningsloven)](https://lovdata.no/dokument/LTI/lov/2008-06-20-44){:lang="no"}.
 
-![Static Badge](https://img.shields.io/badge/Wizard-ELSI-%231abc9cff) *Specific to projects with ethical/legal considerations*\
-<code> If sensitive data (apart from special category personal data) are collected/processed, make sure to classify information security and choose storage and backup solutions accordingly.</code>
+Please note that the specific 'consent' under GDPR as a legal basis is not equivalent with 'informed consent' in the context of health research. For more information please consult the [Opinion 3/2019 concerning the Questions and Answers on the interplay between the Clinical Trials Regulation (CTR) and the General Data Protection regulation (GDPR)](https://www.edpb.europa.eu/documents/legislative-opinion/opinion-32019-concerning-the-questions-and-answers-on-the-interplay_en) of the European data protection board.
+
+##### Research project using 'public interest' as legal basis
+
+Scientific projects at public research institutions will often rely on public interest as legal basis legal basis for the processing of personal data. For compliance with ethical guidelines, participant permission to archive the data for the purpose of future research, and possibly also educational purposes, should be collected and documented.
+
+##### Research project using 'consent' as legal basis
+
+Consent is a possible legal basis for processing of personal data under GDPR. For processing of certain types of personal data, strict requirements apply and processing needs to be based on a condition in addition to the legal basis. Explicit consent is one such possible condition, which must be freely given, specific, informed and unambiguous (GDPR article 9, article 7, and recital 32).
+
+If consent is used as legal basis for processing of personal data consider asking for permission to archive the data for the purpose of future research, and possibly also educational purposes, as part of both the informed and specific consent. Consult the links below, to see if you can use standard consent clauses, which can be reflected with machine readable metadata.
+
+### Will any potentially sensitive information be collected/processed?
+
+<code> If any sensitive information is collected/processed, make sure to classify information security and choose storage and backup solutions accordingly.</code>
 
 The guiding principle in research data management and making data accessible is "as open as possible, as closed as necessary". There can be many reasons why data must be protected. Read more about [Sensitive data and legal backgrounds for handling data as sensitive.](/pages/support_03_legal_ethics#sensitive-data)
 
 Reasons for sensitivity (non-exhaustive) and relevant resources:
-
-* National security
-* Export control regulations
-    * Investigate routines at your department in addition to institutional guidelines
+* Special category personal data
+	* See 
 * Intellectual Property Rights (IPR), commercial issues, or confidentiality issues
     * If you have questions, consult with technology transfer offices or legal advisors at your institution
+* Research security
+    * Investigate routines at your department in addition to institutional guidelines
 * Research on endangered species
 * Research on protected cultural heritage
 * Indigenous Data Governance
-
-Resources on export control:
-
-* sikresiden.no e-learning course [Research security in international cooperation](https://www.sikresiden.no/en/preventive/safetyandsecuretraining "2025-10-06")
-* [Norwegian Agency for Export Control and Sanctions (DEKSA)](https://deksa.no/en/ "2025-03-04")
-* [Norwegian Directorate for Higher Education and Skills: Export control of knowledge transfer and international sanctions](https://hkdir.no/en/guidelines-and-tools-for-responsible-international-knowledge-cooperation/international-research-and-innovation-cooperation/export-control-of-technology-transfer-and-international-sanctions "2026-08-20")
-* [Ministry of Foreign Affairs: Guidelines for technology export (2025) *in Norwegian*](https://www.regjeringen.no/no/dokumenter/veileder-for-eksport-av-teknologi/id3116449/){:lang="no"})
-* [National Research Ethics Committees: Ethical advice on international collaboration in research](https://www.forskningsetikk.no/en/resources/ethical-advice-on-international-collaboration-in-research/ "2026-06-24")
-* [NTNU: Control of knowledge transfer](https://i.ntnu.no/wiki/-/wiki/English/Control+of+knowledge+transfer "2024-10-03")
-* [UiB: Responsible International Knowledge Cooperation](https://www.uib.no/en/udir/173813/responsible-international-knowledge-cooperation "2025-03-04")
-* [UiO: About responsible international cooperation](https://www.uio.no/english/for-employees/support/international-cooperation/about/ "2025-03-04")
-* [UiT: Internasjonalt samarbeid og eksportkontroll *Norwegian only*](https://uit.no/om/informasjonssikkerhet#v-pills-879214 "2025-10-30"){:lang="no"}
 
 Institutional IPR policies:
 
@@ -388,6 +341,19 @@ Technology transfer and innovation contact points:
 * [UiB: Innovation](https://www.uib.no/en/innovation)
 * [UiO: Inven2 as](https://www.inven2.com/innovation/researchers/?lang=en)
 * [UiT: Norinnova](https://norinnova.no/tto/)
+
+Resources on export control and research security:
+
+* sikresiden.no e-learning course [Research security in international cooperation](https://www.sikresiden.no/en/preventive/safetyandsecuretraining "2025-10-06")
+* [Norwegian Agency for Export Control and Sanctions (DEKSA)](https://deksa.no/en/ "2025-03-04")
+* [Norwegian Directorate for Higher Education and Skills: Export control of knowledge transfer and international sanctions](https://hkdir.no/en/guidelines-and-tools-for-responsible-international-knowledge-cooperation/international-research-and-innovation-cooperation/export-control-of-technology-transfer-and-international-sanctions "2026-08-20")
+* [Ministry of Foreign Affairs: Guidelines for technology export (2025) *in Norwegian*](https://www.regjeringen.no/no/dokumenter/veileder-for-eksport-av-teknologi/id3116449/){:lang="no"})
+* [National Research Ethics Committees: Ethical advice on international collaboration in research](https://www.forskningsetikk.no/en/resources/ethical-advice-on-international-collaboration-in-research/ "2026-06-24")
+* [NTNU: Control of knowledge transfer](https://i.ntnu.no/wiki/-/wiki/English/Control+of+knowledge+transfer "2024-10-03")
+* [UiB: Responsible International Knowledge Cooperation](https://www.uib.no/en/udir/173813/responsible-international-knowledge-cooperation "2025-03-04")
+* [UiO: About responsible international cooperation](https://www.uio.no/english/for-employees/support/international-cooperation/about/ "2025-03-04")
+* [UiT: Internasjonalt samarbeid og eksportkontroll *Norwegian only*](https://uit.no/om/informasjonssikkerhet#v-pills-879214 "2025-10-30"){:lang="no"}
+
 
 Resources on Indigenous Data Governance:
 
