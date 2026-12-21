@@ -38,7 +38,7 @@ Data processing and analysis is a central element in the research process and pa
 
 ## Question-specific guidance
 
-### Do you need a shared space with your collaborators to work on data analysis?
+### Do you need a shared space with your collaborators to work on data processing/ analysis?
 
 It might be worth to consider to have a shared work environment with collaborators to avoid the duplication of data, reduce data transfer issues and provide the same software to all project participants. If you are working with large datasets, bandwidth to compute infrastructure or data sources might become an issue. Also consider how critical the access to the workspace is for your project or whether you can tolerate data loss and downtime. It is often best to rely on professionals to operate the infrastructure, also to avoid straining project resources my infrastructure maintenance. Also consider how data is entering and leaving the environment. Sometimes the provisioning of the environment will require active application or will take time.
 
@@ -56,13 +56,17 @@ Shared workspace examples (non-exhaustive):
 * [HUNT Cloud (sensitive data)](https://about.hdc.ntnu.no/) provided by NTNU
 * [SAFE (sensitive data)](https://www.uib.no/en/foremployees/131011/safe) provided by UiB
 
-#### Requirements for using the work space
+#### If applicable: Requirements for using the work space
 
 Some resources may require you to apply for using the work space. Make sure to investigate requirements, and if applicable application deadlines, and the expected time frame to receive an answer.
 
 Sigma2 issues calls for proposal twice a year. There is also a procedure to apply outside the regular call periods.
 
 * [Applying for Sigma2 e-infrastructure resources, e.g. NIRD](https://www.sigma2.no/apply-e-infrastructure-resources)
+
+###  Will you use specific software or tools to process, analyse, or interpret data?
+
+
 
 ### Do you need to plan compute solutions and capacity?
 
@@ -74,42 +78,6 @@ If you will use federated computing in you project this should be considered ear
 Further resources on federated data analysis:
 
 * [DataShield](https://www.datashield.org/)
-
-### Will the data be converted to other file format(s) before archiving?
-
-In some cases data has to be converted to different formats late in the project for archiving. It is important to ensure that there is sufficient computing time and software for this task.
-
-Archiving and working with data have different requirements. You want archived data to be in a **persistent file format** that others can open and read without being dependent on proprietary software, also in a number of years from now. When working actively with the data, you need to be able to process and analyse efficiently and e.g. using software-specific formats can be appropriate. If the two differ, you need to plan for conversions. Complicated (binary) file formats tend to change over time, and software may not stay compatible with older versions. Also, some formats (e.g. DOC, XLS) hamper long term usability by making use of patents or being hampered by restrictive licensing. Be aware that storing data in a persistent format is not only facilitating reuse by others, but also ensures their future internal use (e.g. when loosing access to commercial software).
-
-Ideally a format should be simple, text only, completely described, not restricted by copyrights, and implemented in different software packages.
-
-Resources on file formats and conversions:
-
-* [CESSDA DMEG: File formats and data conversions](https://dmeg.cessda.eu/Data-Management-Expert-Guide/3.-Process/File-formats-and-data-conversion)
-* [DataverseNO: Preferred file formats](https://info.dataverse.no/deposit/file-formats/)
-
-### Will data processing or analysis alter metadata or produce additional metadata?
-
-If your processing and analysis software and workflow engines produce metadata about these steps, it is good practise to consider upfront how this metadata can be captured and archived.
-
-Generally speaking, script-based data cleaning & analysis is easier to reproduce than manual steps for analysis of quantitative data. For analysis of qualitative data, code categories should be exclusive, consistent & documented.
-
-Examples of information to be added to metadata (non-exhaustive):
-
-* Parameters or data coding used during data analysis
-* Using a given version of a reference dataset in data analysis
-
-### Will data processing affect information security?
-
-In some cases data processing will affect e.g. privacy and such data security. For example, it might not longer be possible to identify individuals from aggregated data. However, in some cases only the processed data, but not the raw data might allow easy access to [sensitive information](/pages/support_03_legal_ethics#will-sensitive-information-apart-from-special-category-personal-data-be-collectedprocessed).
-
-Resources on data anonymisation:
-
-* [Research Data Alliance Norway (NO-RDA): Veileder for deling av forskningsdata med personopplysninger *Norwegian only*](https://doi.org/10.18711/j7pc-7883){:lang="no"}
-* [CESSDA DMEG: Anonymisation](https://dmeg.cessda.eu/Data-Management-Expert-Guide/5.-Protect/Anonymisation)
-* [Datatilsynet: A guide to the anonymisation of personal data (2015)](https://www.datatilsynet.no/link/2e642d84d9214490866a297a71a44c78.aspx/download)
-* [EDPB Guidelines 02/2026 on Pseudonymisation](https://www.edpb.europa.eu/public-consultations/guidelines-012025-on-pseudonymisation_en "2026-07-30")
-* [Amnesia anonymisation tool by OpenAire](https://amnesia.openaire.eu/)
 
 ### Will you handle different versions of files or documents?
 
@@ -124,7 +92,16 @@ Resources on version control:
 * [The Turing Way: Version Control for Data](https://the-turing-way.netlify.app/reproducible-research/vcs/vcs-data.html)
 * [Software Carpentry: Version Control with Git](https://swcarpentry.github.io/git-novice/)
 
+### Will data processing or analysis alter metadata or produce additional metadata?
 
+If your processing and analysis software and workflow engines produce metadata about these steps, it is good practise to consider upfront how this metadata can be captured and archived.
+
+Generally speaking, script-based data cleaning & analysis is easier to reproduce than manual steps for analysis of quantitative data. For analysis of qualitative data, code categories should be exclusive, consistent & documented.
+
+Examples of information to be added to metadata (non-exhaustive):
+
+* Parameters or data coding used during data analysis
+* Using a given version of a reference dataset in data analysis
 
 ### Will you be integrating or linking data from different origins or different types of data?
 
@@ -149,3 +126,28 @@ Validation of results without a golden standard is very hard. One way of doing i
 Surrounding all tools in your data processing and analysis workflows with the 'boilerplate' code necessary on the computer system you are using is tedious and error prone. Especially if you are using the same tools in multiple different work flows and/or on multiple different computer architectures. Automated instrumentation, e.g. by using a workflow management system, can prevent many mistakes.
 
 Running a small subset of the data repeatedly can be useful to catch unexpected problems that would otherwise be very hard to detect.
+
+### Will data processing affect information security?
+
+In some cases data processing will affect e.g. privacy and such data security. For example, it might not longer be possible to identify individuals from aggregated data. However, in some cases only the processed data, but not the raw data might allow easy access to [sensitive information](/pages/support_03_legal_ethics#will-sensitive-information-apart-from-special-category-personal-data-be-collectedprocessed).
+
+Resources on data anonymisation:
+
+* [Research Data Alliance Norway (NO-RDA): Veileder for deling av forskningsdata med personopplysninger *Norwegian only*](https://doi.org/10.18711/j7pc-7883){:lang="no"}
+* [CESSDA DMEG: Anonymisation](https://dmeg.cessda.eu/Data-Management-Expert-Guide/5.-Protect/Anonymisation)
+* [Datatilsynet: A guide to the anonymisation of personal data (2015)](https://www.datatilsynet.no/link/2e642d84d9214490866a297a71a44c78.aspx/download)
+* [EDPB Guidelines 02/2026 on Pseudonymisation](https://www.edpb.europa.eu/public-consultations/guidelines-012025-on-pseudonymisation_en "2026-07-30")
+* [Amnesia anonymisation tool by OpenAire](https://amnesia.openaire.eu/)
+
+### Has data to be converted to other file format(s) for long-term preservation?
+
+In some cases data has to be converted to different formats late in the project for archiving. It is important to ensure that there is sufficient computing time and software for this task.
+
+Archiving and working with data have different requirements. You want archived data to be in a **persistent file format** that others can open and read without being dependent on proprietary software, also in a number of years from now. When working actively with the data, you need to be able to process and analyse efficiently and e.g. using software-specific formats can be appropriate. If the two differ, you need to plan for conversions. Complicated (binary) file formats tend to change over time, and software may not stay compatible with older versions. Also, some formats (e.g. DOC, XLS) hamper long term usability by making use of patents or being hampered by restrictive licensing. Be aware that storing data in a persistent format is not only facilitating reuse by others, but also ensures their future internal use (e.g. when loosing access to commercial software).
+
+Ideally a format should be simple, text only, completely described, not restricted by copyrights, and implemented in different software packages.
+
+Resources on file formats and conversions:
+
+* [CESSDA DMEG: File formats and data conversions](https://dmeg.cessda.eu/Data-Management-Expert-Guide/3.-Process/File-formats-and-data-conversion)
+* [DataverseNO: Preferred file formats](https://info.dataverse.no/deposit/file-formats/)

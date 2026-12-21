@@ -3,7 +3,7 @@ layout: page
 <!--type: cheat_sheet-->
 title: Data documentation during the project
 search_exclude: false
-contributors: [Svein Høier, Jenny Ostrop, Ida Juhasz]
+contributors: [Svein Høier, Jenny Ostrop, Ida Juhasz, Live Kvale]
 page_id: support_06_document
 description: Supporting DMP Information, data collection, data creation, data generation, data production
 sidebar: dmp_supporting_information
@@ -32,23 +32,40 @@ turing:
 
 ## About this chapter
 
-This chapter includes information about how metadata and other accompanying information will be handled in the active phase of the project.
+This chapter includes information about how metadata and other accompanying information will be handled in the active phase of the project. This is information needed to understand, contextualise and use data during a research project, and for transparency, verification, reproducibility and reusability after a project is completed.
 
 ## Question-specific guidance
 
-### How will you connect data and respective metadata/data documentation?
+### How will documentation of the data provenance (metadata or paradata) be embedded?
 
 Metadata is data about data, providing the necessary context that allows  understanding or use of data. Providing this information in a structured way facilitates data reuse. Metadata can be descriptive (e.g. title, data content, date of creation), structural (e.g. explaining file organisation), inform about data provenance (e.g. data origin, versions), administrative (e.g. access permissions), legal (e.g. data license), or technical (e.g. data format, tools and software). A metadata standard is a predefined way of describing data.
 
 Paradata is another term used to specifically describe information about how data is collected, used, reused, adapted, and shared. Whereas metadata describes the resource itself, paradata captures user activity and therefore serves as a separate layer of information.
 
-Often there will be multiple ways in which data and metadata and paradata can be linked within a project. Basic descriptive techniques will be relevant to many projects: these include structured and consistent naming of files and folders, using a  README-file to provide information, using embedded metadata/paradata in files, or using a separate metadata-file (a sidecar file for each file in the dataset). More advanced techniques that may be relevant include using a database system for linking metadata/paradata and data, or establishing a data/variable dictionary for the data in the project.
+#### Linking data and documentation
+Often there will be multiple ways in which data and metadata and paradata can be linked within a project. Basic descriptive techniques will be relevant to many projects: these include structured and consistent naming of files and folders, using a  README-file to provide information, using embedded metadata/paradata in files, or using a separate metadata-file (a sidecar file for each file in the dataset). More advanced techniques that may be relevant include using a database system for linking metadata/paradata and data, or establishing a data/variable dictionary or codebook for the data in the project.
 
-Please consult the chapters in e.g. the [RDMkit for life sciences, the CESSDA Data Management Guide, or The Turing Way handbook for more information, e.g. on what to write in a README-file](/pages/support_06_document#further-resources).
+Please consult the chapters in e.g. the [RDMkit for life sciences, the CESSDA Data Management Guide, or The Turing Way handbook for more information](/pages/support_06_document#further-resources), e.g. on what to write in a README-file and discipline-specific data documentation practices.
 
 _Supplementary info: Almost all computer systems will provide some system metadata embedded in files, and provide info on creation date and who has editor or read-only access to the file, for example. Most systems will also provide users with possibilities of adding user metadata that can be embedded in files, such as descriptive tags._
 
-### Do suitable metadata standards exist for the data?
+#### Assinging a license as early as possible
+It is not always clear to everyone in the project (and beyond) what can and cannot be done with a data set. Being clear about reuse conditions and assigning data a license is one requirement of the FAIR principles.
+
+It is helpful to associate each data set with a license as early as possible in the project, and the license should be stored together with the data at all times. A data license should ideally be as free as possible: any restriction like 'only for non-commercial use' or 'attribution required' may have undesired implications, may reduce reusability and thereby the number of citations. If possible, use a computer-readable and computer actionable license.
+
+_Supplementary info: attribution requirements can lead to inconvenient [license stacking](https://mozillascience.github.io/open-data-primers/5.3-license-stacking.html "2024-10-12") and thus limiting reuse. Similarly, restricting commercial use can have unintended consequences._
+
+Further reading:
+
+* [RDMkit: Licensing](https://rdmkit.elixir-europe.org/licensing)
+* [CESSDA DMEG: Licensing your data](https://dmeg.cessda.eu/Data-Management-Expert-Guide/6.-Archive-Publish/Publishing-with-CESSDA-archives/Licensing-your-data)
+* [OpenAIRE: How do I license my research?](https://www.openaire.eu/how-do-i-license-my-research-data)
+* [Figshare: On choosing licenses](https://help.figshare.com/article/what-is-the-most-appropriate-licence-for-my-research)
+* [ELIXIR-BE RDM: Data licences](https://rdm.elixir-belgium.org/data_licences)
+* [Ufal License selector wizard](https://ufal.github.io/public-license-selector/)
+
+### Do suitable metadata standards/schemas exist for the data?
 
 A metadata standard/schema is a predefined set of attributes to describe data in a clear and consistent way. Metadata standards/schemas can be generic or discipline-specific, and research communities have worked together to define what kind of metadata is needed when research of a certain kind is performed and described. Metadata standards/schemas are structured and machine-readable. Complete metadata helps to organise data during the project, and is necessary for data archiving.
 
@@ -72,7 +89,7 @@ Further reading:
 * [RDA metadata standards catalog](https://rdamsc.bath.ac.uk/)
 * [Digital Curation Centre: Metadata standards by discipline](https://www.dcc.ac.uk/guidance/standards/metadata)
 
-### Will you use existing vocabularies/ontologies/terminologies to describe the data?
+### Which vocabularies/ontologies/terminologies can be used to describe the data?
 
 Using defined terms ensures that your data is described consistently, reducing ambiguity and enabling interoperability across systems and disciplines. Controlled vocabularies provide standardised terms, while ontologies add structure by defining hierarchies and relationships between concepts. Please consider which controlled vocabularies, ontologies, or terminologies have relevance within your field of research and can be applied to heighten precision when describing the research data.
 
@@ -88,6 +105,8 @@ For some disciplines, look-up services can help identify relevant vocabularies/o
 
 Some disciplinary vocabularies/ontologies/terminologies examples:
 
+* Research data management
+    * [CODATA Research data management Terminology](https://vocabs.ardc.edu.au/viewById/685)
 * Life sciences
     * [Darwin Core](https://doi.org/10.25504/FAIRsharing.xvf5y3) to describe information about biological diversity
     * [Gene Ontology](https://doi.org/10.25504/FAIRsharing.6xq0ee) for annotation of genes, gene products and sequences
@@ -100,8 +119,8 @@ Some disciplinary vocabularies/ontologies/terminologies examples:
 * Social sciences
     * [European Language Social Science Thesaurus (ELSST)](https://doi.org/10.25504/FAIRsharing.acd824)
     * [Humord](https://data.ub.uio.no/skosmos/humord/nb/) A Norwegian thesaurus for the humanities and social sciences with related disciplines, managed by Oslo University Library.
-* Research data management
-    * [CODATA Research data management Terminology](https://vocabs.ardc.edu.au/viewById/685)
+* Humanities
+	* [Text Encoding Initiative (TEI) Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html "2026-12-21")
 
 Further reading:
 
@@ -142,20 +161,3 @@ Further reading:
 
 * [FAIRCookbook: Permitted uses of data](https://w3id.org/faircookbook/FCB035)
 * Article: Alter, G., Gonzalez-Beltran, A., Ohno-Machado, L., & Rocca-Serra, P. (2020). The Data Tags Suite (DATS) model for discovering data access and use requirements. GigaScience, 9(2), giz165. [doi: 10.1093/gigascience/giz165](https://doi.org/10.1093/gigascience/giz165)
-
-### Will a license be assigned to the data as early as possible?
-
-It is not always clear to everyone in the project (and beyond) what can and cannot be done with a data set. Being clear about reuse conditions and assigning data a license is one requirement of the FAIR principles.
-
-It is helpful to associate each data set with a license as early as possible in the project, and the license should be stored together with the data at all times. A data license should ideally be as free as possible: any restriction like 'only for non-commercial use' or 'attribution required' may have undesired implications, may reduce reusability and thereby the number of citations. If possible, use a computer-readable and computer actionable license.
-
-_Supplementary info: attribution requirements can lead to inconvenient [license stacking](https://mozillascience.github.io/open-data-primers/5.3-license-stacking.html "2024-10-12") and thus limiting reuse. Similarly, restricting commercial use can have unintended consequences._
-
-Further reading:
-
-* [RDMkit: Licensing](https://rdmkit.elixir-europe.org/licensing)
-* [CESSDA DMEG: Licensing your data](https://dmeg.cessda.eu/Data-Management-Expert-Guide/6.-Archive-Publish/Publishing-with-CESSDA-archives/Licensing-your-data)
-* [OpenAIRE: How do I license my research?](https://www.openaire.eu/how-do-i-license-my-research-data)
-* [Figshare: On choosing licenses](https://help.figshare.com/article/what-is-the-most-appropriate-licence-for-my-research)
-* [ELIXIR-BE RDM: Data licences](https://rdm.elixir-belgium.org/data_licences)
-* [Ufal License selector wizard](https://ufal.github.io/public-license-selector/)
