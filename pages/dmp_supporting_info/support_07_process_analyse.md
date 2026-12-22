@@ -38,11 +38,29 @@ Data processing and analysis is a central element in the research process and pa
 
 ## Question-specific guidance
 
+###  Will you use specific software or tools to process, analyse, or interpret data?
+
+Datasets may require specific software to be accessed, processed, analysed, or interpreted. Identifying such software is helpful to ensure that project members and future users have access to the tools needed to work with the data. List relevant software and version numbers.
+
+If you are using commercially licensed software products, make sure to include the costs in the chapter [Responsibilites and Resources](/pages/support_09_responsibilities_resources). It is advisable to also have a plan for ensuring data access when a service is discontinued, e.g. by having data copies in a non-proprietary format.
+
+#### If applicable: Software environment, dependencies and computational reproducibility
+
+If analyses use code, scripts, packages, libraries, containers, or other computational dependencies, describe the software environment needed to reproduce the workflow.
+
+_Supplementary info: In R, you can use `sessionInfo()` to get information about the current session and installed packages. For Python, the PyPI package `session-info` provides a similary functionality._
+
+Furter reading:
+* [The Turing Way: Reproducible Environments](https://book.the-turing-way.org/reproducible-research/renv/ "2026-12-22")
+* [CodeRefinery: Recording dependencies](https://coderefinery.github.io/reproducible-research/dependencies/ "2026-12-22")
+
 ### Do you need a shared space with your collaborators to work on data processing/ analysis?
 
-It might be worth to consider to have a shared work environment with collaborators to avoid the duplication of data, reduce data transfer issues and provide the same software to all project participants. If you are working with large datasets, bandwidth to compute infrastructure or data sources might become an issue. Also consider how critical the access to the workspace is for your project or whether you can tolerate data loss and downtime. It is often best to rely on professionals to operate the infrastructure, also to avoid straining project resources my infrastructure maintenance. Also consider how data is entering and leaving the environment. Sometimes the provisioning of the environment will require active application or will take time.
+Some projects will need a digital work environment for data processing/analysis to fulfill computational needs or security requirements. A shared work space with collaborators might be also worth to consider to avoid the duplication of data, reduce data transfer issues and provide the same software to all project participants. Sometimes such a system is called a *Virtual Research Environment*.
 
-As work spaces usually will include some form of data storage, please add the work space to the [list of used storage solutions](/pages/support_04_store_protect#where-will-you-store-data-and-documents), including considerations on the aspects of information security. Then, you can add specific information on work spaces in this question.
+As work spaces usually will include some form of data storage, please add the work space to the [list of used storage solutions](/pages/support_04_store_protect#where-will-you-store-data-and-documents), including considerations on the aspects of information security. Then, you can add specific information on the work space in this question.
+
+If you are working with large datasets, bandwidth to compute infrastructure or data sources might become an issue. Also consider how critical the access to the workspace is for your project or whether you can tolerate data loss and downtime. Also consider how data is entering and leaving the environment. It is often best to rely on professionals to operate the infrastructure, also to avoid straining project resources my infrastructure maintenance. Sometimes the provisioning of the environment will require active application or will take time.
 
 Shared workspace examples (non-exhaustive):
 
@@ -60,13 +78,9 @@ Shared workspace examples (non-exhaustive):
 
 Some resources may require you to apply for using the work space. Make sure to investigate requirements, and if applicable application deadlines, and the expected time frame to receive an answer.
 
-Sigma2 issues calls for proposal twice a year. There is also a procedure to apply outside the regular call periods.
+The national e-infrastructure Sigma2 issues calls for proposal twice a year. There is also a procedure to apply outside the regular call periods.
 
 * [Applying for Sigma2 e-infrastructure resources, e.g. NIRD](https://www.sigma2.no/apply-e-infrastructure-resources)
-
-###  Will you use specific software or tools to process, analyse, or interpret data?
-
-
 
 ### Do you need to plan compute solutions and capacity?
 
